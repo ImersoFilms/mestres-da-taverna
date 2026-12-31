@@ -1,8 +1,8 @@
 {
- "version": "2.5.0",
- "file": "mestres-2.5.0.pacote",
- "sha256": "7da73b9463768a8c053c1fc0f5498fa1e540f59b47b786b229a054bdf359bf74",
- "bytes": 1464951,
+ "version": "2.5.1",
+ "file": "mestres-2.5.1.pacote",
+ "sha256": "ad1e13656c0b54fbc81c38872882dcd547c1cf63719fc610c908e19cd4f330d6",
+ "bytes": 1467622,
  "instalador": "2.2.0",
- "notas": "Prepara o ranking mensal entre os jogadores: opcional, com pontos por combate vencido e boa colocação. No Modo Professor tudo vale 1,5 vez. Ele aparece no painel assim que for ligado."
+ "notas": "Painel: tentativa de correção dos botões que paravam de responder no menu Campos de Batalha. O painel volta sozinho para a frente quando outra janela o cobre.\nNovo arquivo diagnostico.txt, que fica só no seu computador e não é enviado: registra cliques no painel e o nome da janela que estiver na frente dele ou do jogo."
 }
