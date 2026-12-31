@@ -1,8 +1,8 @@
 {
- "version": "2.4.0",
- "file": "mestres-2.4.0.pacote",
- "sha256": "e69cf8683eb1fa06ca71723d4f6fc1637b0446905dfc3c71f3ad7e9b9346549d",
- "bytes": 1457887,
+ "version": "2.5.0",
+ "file": "mestres-2.5.0.pacote",
+ "sha256": "7da73b9463768a8c053c1fc0f5498fa1e540f59b47b786b229a054bdf359bf74",
+ "bytes": 1464951,
  "instalador": "2.2.0",
- "notas": "Botões do painel refeitos: ele agora tem janela própria e não deve mais parar de responder, nem depois do Alt+Tab. Novo Modo Professor: ajuda só na escolha do herói e aprende com as suas partidas no topo."
+ "notas": "Prepara o ranking mensal entre os jogadores: opcional, com pontos por combate vencido e boa colocação. No Modo Professor tudo vale 1,5 vez. Ele aparece no painel assim que for ligado."
 }
