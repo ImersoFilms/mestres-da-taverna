@@ -1,8 +1,8 @@
 {
- "version": "2.2.1",
- "file": "mestres-2.2.1.pacote",
- "sha256": "0a829871c8e70894d4b515cb7b371667f92eed01936cff0ac90a14436ddb271b",
- "bytes": 1451041,
+ "version": "2.3.0",
+ "file": "mestres-2.3.0.pacote",
+ "sha256": "0aa7cc290a0996abef1b24d52159735910d7c00c792d073e1c3d61c87b24e016",
+ "bytes": 1454985,
  "instalador": "2.2.0",
- "notas": "Botões dos Ajustes mais espaçados. É também o teste do botão de atualizar: se você está lendo isto, funcionou."
+ "notas": "Prepara o aprendizado da comunidade: em breve você poderá, se quiser, ajudar as dicas a melhorar com suas partidas no topo."
 }
