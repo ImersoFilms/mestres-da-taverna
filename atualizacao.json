@@ -1,8 +1,8 @@
 {
- "version": "2.3.1",
- "file": "mestres-2.3.1.pacote",
- "sha256": "d69583f048643f1a8535be2340145e8b8cb00e12eff14a136d3e617f708ff2cc",
- "bytes": 1455945,
+ "version": "2.4.0",
+ "file": "mestres-2.4.0.pacote",
+ "sha256": "e69cf8683eb1fa06ca71723d4f6fc1637b0446905dfc3c71f3ad7e9b9346549d",
+ "bytes": 1457887,
  "instalador": "2.2.0",
- "notas": "Corrige os botões do painel que não respondiam (minimizar, ajustes e histórico). O programa agora também avisa perto do relógio quando sai versão nova."
+ "notas": "Botões do painel refeitos: ele agora tem janela própria e não deve mais parar de responder, nem depois do Alt+Tab. Novo Modo Professor: ajuda só na escolha do herói e aprende com as suas partidas no topo."
 }
