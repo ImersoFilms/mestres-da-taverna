@@ -1,8 +1,8 @@
 {
- "version": "2.3.0",
- "file": "mestres-2.3.0.pacote",
- "sha256": "0aa7cc290a0996abef1b24d52159735910d7c00c792d073e1c3d61c87b24e016",
- "bytes": 1454985,
+ "version": "2.3.1",
+ "file": "mestres-2.3.1.pacote",
+ "sha256": "d69583f048643f1a8535be2340145e8b8cb00e12eff14a136d3e617f708ff2cc",
+ "bytes": 1455945,
  "instalador": "2.2.0",
- "notas": "Prepara o aprendizado da comunidade: em breve você poderá, se quiser, ajudar as dicas a melhorar com suas partidas no topo."
+ "notas": "Corrige os botões do painel que não respondiam (minimizar, ajustes e histórico). O programa agora também avisa perto do relógio quando sai versão nova."
 }
